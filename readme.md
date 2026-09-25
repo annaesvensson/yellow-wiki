@@ -1,4 +1,4 @@
-# Wiki 0.9.5
+# Wiki 1.0.1
 
 Wiki for your website. Developed by Anna Svensson.
 
