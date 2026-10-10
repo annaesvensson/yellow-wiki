@@ -1,4 +1,4 @@
-# Wiki 1.0.1
+# Wiki 1.0.2
 
 Wiki für deine Webseite. Entwickelt von Anna Svensson.
 

@@ -2,7 +2,7 @@
 // Wiki extension, https://github.com/annaesvensson/yellow-wiki
 
 class YellowWiki {
-    const VERSION = "1.0.1";
+    const VERSION = "1.0.2";
     public $yellow;         // access to API
     
     // Handle initialisation
@@ -147,14 +147,14 @@ class YellowWiki {
             $pages->sort($chronologicalOrder ? "modified" : "title", !$chronologicalOrder);
             if (!is_array_empty($pagesFilter)) {
                 $text = implode(" ", $pagesFilter);
-                $this->yellow->page->set("titleHeader", $text." - ".$this->yellow->page->get("sitename"));
-                $this->yellow->page->set("titleContent", $this->yellow->page->get("title").": ".$text);
-                $this->yellow->page->set("title", $this->yellow->page->get("title").": ".$text);
-                $this->yellow->page->set("wikiChronologicalOrder", $chronologicalOrder);
+                $page->set("titleHeader", $text." - ".$page->get("sitename"));
+                $page->set("titleContent", $page->get("title").": ".$text);
+                $page->set("title", $page->get("title").": ".$text);
+                $page->set("wikiChronologicalOrder", $chronologicalOrder);
             }
-            $this->yellow->page->setPages("wiki", $pages);
-            $this->yellow->page->setLastModified($pages->getModified());
-            $this->yellow->page->setHeader("Cache-Control", "max-age=60");
+            $page->setPages("wiki", $pages);
+            $page->setLastModified($pages->getModified());
+            $page->setHeader("Cache-Control", "max-age=60");
         }
         if ($name=="wiki") {
             $wikiStartLocation = $this->yellow->system->get("wikiStartLocation");
@@ -163,7 +163,7 @@ class YellowWiki {
             } else {
                 $wikiStart = $this->yellow->content->find($wikiStartLocation);
             }
-            $this->yellow->page->setPage("wikiStart", $wikiStart);
+            $page->setPage("wikiStart", $wikiStart);
         }
     }
     
