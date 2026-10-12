@@ -12,9 +12,11 @@ Wiki för din webbplats. Utvecklad av Anna Svensson.
 
 Wikin finns på din webbplats som `http://website/wiki/`. För att skapa en ny wikisida, lägg till en ny fil i wiki-mappen. Ställ in `Title` och andra [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page) högst upp på en sida. Använd `Tag` för att gruppera liknande sidor.
 
-## Hur man redigerar en wiki
-
 Om du vill redigera wikisidor i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra detta på din webbplats på `http://website/edit/wiki/`. Om du vill redigera wikisidor på din [dator](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md), ta en titt på `content/2-wiki` mappen. Här är några tips.  Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page). Nedan kan du ändra text och bilder. [Läs mer om textformatering](https://datenstrom.se/sv/yellow/help/how-to-change-the-content).
+
+## Hur man anpassar en wiki
+
+Du kan anpassa utseendet på din webbplats med HTML och CSS. HTML för wikistartsidan kan anpassas i filen `system/layouts/wiki-start.html`, CSS kan anpassas i det aktuella temat. [Läs mer om HTML och CSS](https://datenstrom.se/sv/yellow/help/how-to-customise-html-and-css).
 
 ## Hur man visar wikiinformation
 
@@ -131,7 +133,7 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 <a id="inställningar-files"></a>Följande filer kan anpassas:
 
 `content/shared/page-new-wiki.md` = innehållsfil för ny wikisida  
-`system/layouts/wiki.html` = layoutfil för enskild wikisida  
 `system/layouts/wiki-start.html` = layoutfil för wikistartsida  
+`system/layouts/wiki.html` = layoutfil för enskild wikisida  
 
 Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).

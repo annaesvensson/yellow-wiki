@@ -12,9 +12,11 @@ Wiki for your website. Developed by Anna Svensson.
 
 The wiki is available on your website as `http://website/wiki/`. To create a new wiki page, add a new file to the wiki folder. Set `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page. Use `Tag` to group similar pages together.
 
-## How to edit a wiki
-
 If you want to edit wiki pages in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/wiki/`. If you want to edit wiki pages on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content/2-wiki` folder. Here are some tips. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://datenstrom.se/yellow/help/how-to-change-the-content).
+
+## How to customise a wiki
+
+You can customise the appearance of your website with HTML and CSS. The HTML for the  wiki start page can be customised in file `system/layouts/wiki-start.html`, the CSS can be customised in the current theme. [Learn more about HTML and CSS](https://datenstrom.se/yellow/help/how-to-customise-html-and-css).
 
 ## How to show wiki information
 
@@ -131,7 +133,7 @@ The following settings can be configured in file `system/extensions/yellow-syste
 <a id="settings-files"></a>The following files can be customised:
 
 `content/shared/page-new-wiki.md` = content file for new wiki page  
-`system/layouts/wiki.html` = layout file for individual wiki page  
 `system/layouts/wiki-start.html` = layout file for wiki start page  
+`system/layouts/wiki.html` = layout file for individual wiki page  
 
 Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
