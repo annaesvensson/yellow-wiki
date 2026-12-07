@@ -1,6 +1,6 @@
 # Wiki 1.0.2
 
-Wiki för din webbplats. Utvecklad av Anna Svensson.
+Wiki för din webbplats. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
@@ -12,7 +12,7 @@ Wiki för din webbplats. Utvecklad av Anna Svensson.
 
 Wikin finns på din webbplats som `http://website/wiki/`. För att skapa en ny wikisida, lägg till en ny fil i wiki-mappen. Ställ in `Title` och andra [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page) högst upp på en sida. Använd `Tag` för att gruppera liknande sidor.
 
-Om du vill redigera wikisidor i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra detta på din webbplats på `http://website/edit/wiki/`. Om du vill redigera wikisidor på din [dator](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md), ta en titt på `content/2-wiki` mappen. Här är några tips.  Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page). Nedan kan du ändra text och bilder. [Läs mer om textformatering](https://datenstrom.se/sv/yellow/help/how-to-change-the-content).
+Om du vill redigera wikisidor i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra detta på din webbplats på `http://website/edit/wiki/`. Om du vill redigera wikisidor på din [dator](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md), ta en titt på `content/2-wiki` mappen. Här är några tips.  Högst upp på en sida kan du ändra `Title` och andra [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page). Nedan kan du ändra text och bilder. [Läs mer om textformatering](https://github.com/annaesvensson/yellow-markdown/tree/main/readme-sv.md).
 
 ## Hur man anpassar en wiki
 
@@ -135,5 +135,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 `content/shared/page-new-wiki.md` = innehållsfil för ny wikisida  
 `system/layouts/wiki-start.html` = layoutfil för wikistartsida  
 `system/layouts/wiki.html` = layoutfil för enskild wikisida  
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).

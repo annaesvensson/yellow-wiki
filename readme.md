@@ -1,6 +1,6 @@
 # Wiki 1.0.2
 
-Wiki for your website. Developed by Anna Svensson.
+Wiki for your website. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -12,7 +12,7 @@ Wiki for your website. Developed by Anna Svensson.
 
 The wiki is available on your website as `http://website/wiki/`. To create a new wiki page, add a new file to the wiki folder. Set `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page. Use `Tag` to group similar pages together.
 
-If you want to edit wiki pages in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/wiki/`. If you want to edit wiki pages on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content/2-wiki` folder. Here are some tips. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://datenstrom.se/yellow/help/how-to-change-the-content).
+If you want to edit wiki pages in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/wiki/`. If you want to edit wiki pages on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content/2-wiki` folder. Here are some tips. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
 
 ## How to customise a wiki
 
@@ -135,5 +135,3 @@ The following settings can be configured in file `system/extensions/yellow-syste
 `content/shared/page-new-wiki.md` = content file for new wiki page  
 `system/layouts/wiki-start.html` = layout file for wiki start page  
 `system/layouts/wiki.html` = layout file for individual wiki page  
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
