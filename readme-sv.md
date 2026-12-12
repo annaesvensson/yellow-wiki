@@ -16,7 +16,7 @@ Om du vill redigera wikisidor i en [webbläsare](https://github.com/annaesvensso
 
 ## Hur man anpassar en wiki
 
-Du kan anpassa utseendet på din webbplats med HTML och CSS. HTML för wikistartsidan kan anpassas i filen `system/layouts/wiki-start.html`, CSS kan anpassas i det aktuella temat. [Läs mer om HTML och CSS](https://datenstrom.se/sv/yellow/help/how-to-customise-html-and-css).
+Du kan anpassa utseendet på din webbplats med HTML och CSS. HTML för wikistartsidan kan anpassas i filen `system/layouts/wiki-start.html`, CSS kan anpassas i det aktuella temat. [Läs mer om HTML och CSS](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-anpassar-html-och-css).
 
 ## Hur man visar wikiinformation
 
@@ -96,7 +96,7 @@ Skapa länkar till wikin:
 
     [Se alla sidor](/wiki/special:pages/)
     [Se senaste ändringarna](/wiki/special:changes/)
-    [Se sidor av Datenstrom](/wiki/author:datenstrom/)
+    [Se sidor av Anna Svensson](/wiki/author:anna-svensson/)
     [Se sidor om kaffe](/wiki/tag:kaffe/)
     [Se wiki exempelsida](/wiki/wiki-exempelsida)
 

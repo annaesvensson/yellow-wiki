@@ -16,7 +16,7 @@ Falls du Wikiseiten im [Webbrowser](https://github.com/annaesvensson/yellow-edit
 
 ## Wie man ein Wiki anpasst
 
-Du kannst das Aussehen deiner Webseite mit HTML und CSS anpassen. Das HTML für die Wikistartseite kann man in der Datei `system/layouts/wiki-start.html` anpassen, das CSS kann man im aktuellen Theme anpassen. [Weitere Informationen zu HTML und CSS](https://datenstrom.se/de/yellow/help/how-to-customise-html-and-css).
+Du kannst das Aussehen deiner Webseite mit HTML und CSS anpassen. Das HTML für die Wikistartseite kann man in der Datei `system/layouts/wiki-start.html` anpassen, das CSS kann man im aktuellen Theme anpassen. [Weitere Informationen zu HTML und CSS](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-html-und-css-anpasst).
 
 ## Wie man Wikiinformationen anzeigt
 
@@ -96,7 +96,7 @@ Links zum Wiki erstellen:
 
     [Siehe alle Seiten](/wiki/special:pages/)
     [Siehe letzte Änderungen](/wiki/special:changes/)
-    [Siehe Seiten von Datenstrom](/wiki/author:datenstrom/)
+    [Siehe Seiten von Anna Svensson](/wiki/author:anna-svensson/)
     [Siehe Seiten über Kaffee](/wiki/tag:kaffee/)
     [Siehe Wiki-Beispielseite](/wiki/wiki-beispielseite)
 

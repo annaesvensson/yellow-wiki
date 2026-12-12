@@ -16,7 +16,7 @@ If you want to edit wiki pages in a [web browser](https://github.com/annaesvenss
 
 ## How to customise a wiki
 
-You can customise the appearance of your website with HTML and CSS. The HTML for the  wiki start page can be customised in file `system/layouts/wiki-start.html`, the CSS can be customised in the current theme. [Learn more about HTML and CSS](https://datenstrom.se/yellow/help/how-to-customise-html-and-css).
+You can customise the appearance of your website with HTML and CSS. The HTML for the  wiki start page can be customised in file `system/layouts/wiki-start.html`, the CSS can be customised in the current theme. [Learn more about HTML and CSS](https://github.com/annaesvensson/yellow-core#how-to-customise-html-and-css).
 
 ## How to show wiki information
 
@@ -96,7 +96,7 @@ Making links to wiki:
 
     [See all pages](/wiki/special:pages/)
     [See recent changes](/wiki/special:changes/)
-    [See pages by Datenstrom](/wiki/author:datenstrom/)
+    [See pages by Anna Svensson](/wiki/author:anna-svensson/)
     [See pages about coffee](/wiki/tag:coffee/)
     [See wiki example page](/wiki/wiki-example-page)
 
