@@ -12,11 +12,11 @@ Wiki for your website. Extension for Yellow. Developed by Anna Svensson.
 
 The wiki is available on your website as `http://website/wiki/`. To create a new wiki page, add a new file to the wiki folder. Set `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page. Use `Tag` to group similar pages together.
 
-If you want to edit wiki pages in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/wiki/`. If you want to edit wiki pages on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content/2-wiki` folder. Here are some tips. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
+If you want to edit wiki pages in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/wiki/`. If you want to edit wiki pages in a [text editor](https://github.com/annaesvensson/yellow-core), have a look inside your `content/2-wiki` folder. Here are some tips. At the top of a page you can change `Title` and other [page settings](https://github.com/annaesvensson/yellow-core#settings-page). Below you can change text and images. [Learn more about text formatting](https://github.com/annaesvensson/yellow-markdown).
 
 ## How to customise a wiki
 
-You can customise the appearance of your website with HTML and CSS. The HTML for the  wiki start page can be customised in file `system/layouts/wiki-start.html`, the CSS can be customised in the current theme. [Learn more about HTML and CSS](https://github.com/annaesvensson/yellow-core#how-to-customise-html-and-css).
+You can customise the appearance of your website with HTML and CSS. The HTML for the wiki start page can be customised in file `system/layouts/wiki-start.html`, the CSS can be customised in the current theme. [Learn more about HTML and CSS](https://github.com/annaesvensson/yellow-core#how-to-customise-html-and-css).
 
 ## How to show wiki information
 
