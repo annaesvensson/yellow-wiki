@@ -132,6 +132,6 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 
 <a id="einstellungen-files"></a>Die folgenden Dateien können angepasst werden:
 
-`content/shared/page-new-wiki.md` = Inhaltsdatei für neue Wikiseite  
+`content/shared/page-new-wiki.md` = Inhaltsdatei für neue Wikiseite im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md)  
 `system/layouts/wiki-start.html` = Layoutdatei für die Wikistartseite  
 `system/layouts/wiki.html` = Layoutdatei für individuelle Wikiseite  

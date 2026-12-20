@@ -132,6 +132,6 @@ The following settings can be configured in file `system/extensions/yellow-syste
 
 <a id="settings-files"></a>The following files can be customised:
 
-`content/shared/page-new-wiki.md` = content file for new wiki page  
+`content/shared/page-new-wiki.md` = content file for new wiki page in a [web browser](https://github.com/annaesvensson/yellow-edit)  
 `system/layouts/wiki-start.html` = layout file for wiki start page  
 `system/layouts/wiki.html` = layout file for individual wiki page  

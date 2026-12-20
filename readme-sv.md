@@ -132,6 +132,6 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 
 <a id="inställningar-files"></a>Följande filer kan anpassas:
 
-`content/shared/page-new-wiki.md` = innehållsfil för ny wikisida  
+`content/shared/page-new-wiki.md` = innehållsfil för ny wikisida i [webbläsaren](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md)  
 `system/layouts/wiki-start.html` = layoutfil för wikistartsida  
 `system/layouts/wiki.html` = layoutfil för enskild wikisida  
