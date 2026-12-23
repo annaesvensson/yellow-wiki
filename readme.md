@@ -100,17 +100,17 @@ Making links to wiki:
     [See pages about coffee](/wiki/tag:coffee/)
     [See wiki example page](/wiki/wiki-example-page)
 
-Configuring wiki address in the settings, URL is automatically detected:
+Configuring wiki address in the system settings, URL is automatically detected:
 
     WikiStartLocation: auto
     WikiNewLocation: @title
 
-Configuring wiki address in the settings, URL with subfolder for author:
+Configuring wiki address in the system settings, URL with subfolder for author:
 
     WikiStartLocation: /wiki/
     WikiNewLocation: /wiki/@author/@title
 
-Configuring wiki address in the settings, URL with subfolder for categorisation:
+Configuring wiki address in the system settings, URL with subfolder for categorisation:
 
     WikiStartLocation: /wiki/
     WikiNewLocation: /wiki/@tag/@title

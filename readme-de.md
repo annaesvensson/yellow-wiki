@@ -100,17 +100,17 @@ Links zum Wiki erstellen:
     [Siehe Seiten über Kaffee](/wiki/tag:kaffee/)
     [Siehe Wiki-Beispielseite](/wiki/wiki-beispielseite)
 
-Wikiadresse in den Einstellungen festlegen, URL wird automatisch erkannt:
+Wikiadresse in den Systemeinstellungen festlegen, URL wird automatisch erkannt:
 
     WikiStartLocation: auto
     WikiNewLocation: @title
 
-Wikiadresse in den Einstellungen festlegen, URL mit Unterverzeichnis für Autor:
+Wikiadresse in den Systemeinstellungen festlegen, URL mit Unterverzeichnis für Autor:
 
     WikiStartLocation: /wiki/
     WikiNewLocation: /wiki/@author/@title
 
-Wikiadresse in den Einstellungen festlegen, URL mit Unterverzeichnis zur Kategorisierung:
+Wikiadresse in den Systemeinstellungen festlegen, URL mit Unterverzeichnis zur Kategorisierung:
 
     WikiStartLocation: /wiki/
     WikiNewLocation: /wiki/@tag/@title

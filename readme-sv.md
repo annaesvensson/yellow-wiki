@@ -100,17 +100,17 @@ Skapa länkar till wikin:
     [Se sidor om kaffe](/wiki/tag:kaffe/)
     [Se wiki exempelsida](/wiki/wiki-exempelsida)
 
-Konfigurera wikiadress i inställningar, URL identifieras automatiskt:
+Konfigurera wikiadress i systeminställningar, URL identifieras automatiskt:
 
     WikiStartLocation: auto
     WikiNewLocation: @title
 
-Konfigurera wikiadress i inställningar, URL med undermapp för författare:
+Konfigurera wikiadress i systeminställningar, URL med undermapp för författare:
 
     WikiStartLocation: /wiki/
     WikiNewLocation: /wiki/@author/@title
 
-Konfigurera wikiadress i inställningar, URL med undermapp för kategorisering:
+Konfigurera wikiadress i systeminställningar, URL med undermapp för kategorisering:
 
     WikiStartLocation: /wiki/
     WikiNewLocation: /wiki/@tag/@title
